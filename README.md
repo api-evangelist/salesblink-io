@@ -65,4 +65,174 @@
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
 SalesBlink Cold Email is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://salesblink.io/
+
+**Areas:** Cold Email · AI Agents · Email Warmup · Email Verification · Outbound Sales · Inbound Sales
+
+## SalesBlink Cold Email on APIs.io
+
+Everything profiled for SalesBlink Cold Email is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/salesblink-io/](https://apis.io/providers/salesblink-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (28)
+
+- [SalesBlink Cold Email Account API](https://apis.io/apis/salesblink-io/salesblink-io-account-api/) — The Account API from SalesBlink Cold Email, for account.
+- [SalesBlink Cold Email Activity API](https://apis.io/apis/salesblink-io/salesblink-io-activity-api/) — The Activity API from SalesBlink Cold Email, for activity.
+- [SalesBlink Cold Email Analytics API](https://apis.io/apis/salesblink-io/salesblink-io-analytics-api/) — The Analytics API from SalesBlink Cold Email, for analytics.
+- [SalesBlink Cold Email API Keys API](https://apis.io/apis/salesblink-io/salesblink-io-api-keys-api/) — The API Keys API from SalesBlink Cold Email, for api keys.
+- [SalesBlink Cold Email Authentication API](https://apis.io/apis/salesblink-io/salesblink-io-authentication-api/) — The Authentication API from SalesBlink Cold Email, for authentication.
+- [SalesBlink Cold Email Billing API](https://apis.io/apis/salesblink-io/salesblink-io-billing-api/) — The Billing API from SalesBlink Cold Email, for billing.
+- [SalesBlink Cold Email Blocklist API](https://apis.io/apis/salesblink-io/salesblink-io-blocklist-api/) — The Blocklist API from SalesBlink Cold Email, for blocklist.
+- [SalesBlink Cold Email DFY API](https://apis.io/apis/salesblink-io/salesblink-io-dfy-api/) — The DFY API from SalesBlink Cold Email, for dfy.
+- [SalesBlink Cold Email Domains API](https://apis.io/apis/salesblink-io/salesblink-io-domains-api/) — The Domains API from SalesBlink Cold Email, for domains.
+- [SalesBlink Cold Email Email Verification API](https://apis.io/apis/salesblink-io/salesblink-io-email-verification-api/) — The Email Verification API from SalesBlink Cold Email, for email verification.
+- [SalesBlink Cold Email Folders API](https://apis.io/apis/salesblink-io/salesblink-io-folders-api/) — The Folders API from SalesBlink Cold Email, for folders.
+- [SalesBlink Cold Email Inbox API](https://apis.io/apis/salesblink-io/salesblink-io-inbox-api/) — The Inbox API from SalesBlink Cold Email, for inbox.
+- [SalesBlink Cold Email Inbox Placement API](https://apis.io/apis/salesblink-io/salesblink-io-inbox-placement-api/) — The Inbox Placement API from SalesBlink Cold Email, for inbox placement.
+- [SalesBlink Cold Email Leads API](https://apis.io/apis/salesblink-io/salesblink-io-leads-api/) — The Leads API from SalesBlink Cold Email, for leads.
+- [SalesBlink Cold Email Lists API](https://apis.io/apis/salesblink-io/salesblink-io-lists-api/) — The Lists API from SalesBlink Cold Email, for lists.
+- [SalesBlink Cold Email Mailboxes API](https://apis.io/apis/salesblink-io/salesblink-io-mailboxes-api/) — The Mailboxes API from SalesBlink Cold Email, for mailboxes.
+- [SalesBlink Cold Email OAuth API](https://apis.io/apis/salesblink-io/salesblink-io-oauth-api/) — The OAuth API from SalesBlink Cold Email, for oauth.
+- [SalesBlink Cold Email Reports API](https://apis.io/apis/salesblink-io/salesblink-io-reports-api/) — The Reports API from SalesBlink Cold Email, for reports.
+- [SalesBlink Cold Email Sequence Stats API](https://apis.io/apis/salesblink-io/salesblink-io-sequence-stats-api/) — The Sequence Stats API from SalesBlink Cold Email, for sequence stats.
+- [SalesBlink Cold Email Sequences API](https://apis.io/apis/salesblink-io/salesblink-io-sequences-api/) — The Sequences API from SalesBlink Cold Email, for sequences.
+- [SalesBlink Cold Email Signatures API](https://apis.io/apis/salesblink-io/salesblink-io-signatures-api/) — The Signatures API from SalesBlink Cold Email, for signatures.
+- [SalesBlink Cold Email Tasks API](https://apis.io/apis/salesblink-io/salesblink-io-tasks-api/) — The Tasks API from SalesBlink Cold Email, for tasks.
+- [SalesBlink Cold Email Team API](https://apis.io/apis/salesblink-io/salesblink-io-team-api/) — The Team API from SalesBlink Cold Email, for team.
+- [SalesBlink Cold Email Templates API](https://apis.io/apis/salesblink-io/salesblink-io-templates-api/) — The Templates API from SalesBlink Cold Email, for templates.
+- [SalesBlink Cold Email Users API](https://apis.io/apis/salesblink-io/salesblink-io-users-api/) — The Users API from SalesBlink Cold Email, for users.
+- [SalesBlink Cold Email Warmup API](https://apis.io/apis/salesblink-io/salesblink-io-warmup-api/) — The Warmup API from SalesBlink Cold Email, for warmup.
+- [SalesBlink Cold Email Webhooks API](https://apis.io/apis/salesblink-io/salesblink-io-webhooks-api/) — The Webhooks API from SalesBlink Cold Email, for webhooks.
+- [SalesBlink Cold Email Workspaces API](https://apis.io/apis/salesblink-io/salesblink-io-workspaces-api/) — The Workspaces API from SalesBlink Cold Email, for workspaces.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Salesblink Io Webhooks](https://apis.io/asyncapis/salesblink-io/salesblink-io-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SalesBlink Cold Email Agentic Access](https://apis.io/agentic-access/salesblink-io/salesblink-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Contact](https://apis.io/schemas/salesblink-io/salesblink-io-contact/)
+- [Mailbox](https://apis.io/schemas/salesblink-io/salesblink-io-mailbox/)
+- [Webhook](https://apis.io/schemas/salesblink-io/salesblink-io-webhook/)
+- [WebhookDelivery](https://apis.io/schemas/salesblink-io/salesblink-io-webhook-delivery/)
+- [WebhookEventPayload](https://apis.io/schemas/salesblink-io/salesblink-io-webhook-event-payload/)
+- [WebhookFilters](https://apis.io/schemas/salesblink-io/salesblink-io-webhook-filters/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Salesblink Io Context](https://apis.io/jsonld/salesblink-io/salesblink-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SalesBlink Cold Email API Rules](https://apis.io/rules/salesblink-io/salesblink-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SalesBlink Cold Email Authentication](https://apis.io/security/salesblink-io/salesblink-io-authentication/)
+- [SalesBlink Cold Email Domain Security](https://apis.io/security/salesblink-io/salesblink-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SalesBlink Cold Email Plans Pricing](https://apis.io/plans/salesblink-io/salesblink-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://salesblink.io/)
+- [Getting started](https://help.salesblink.io/category/getting-started)
+- [API reference](https://developer.salesblink.io/)
+- [Pricing](https://salesblink.io/pricing)
+- [Blog](https://salesblink.io/blog)
+- [Terms of service](https://salesblink.io/terms-and-conditions)
+- [Privacy policy](https://salesblink.io/privacy-policy)
+- [GitHub](https://github.com/open-salesblink)
+- [Status](https://status.salesblink.io/)
+
+## API Evangelist rating
+
+**Kin Score 56.4** — strong · rubric 0.43.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 70.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 45.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 44.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | documented (partial credit) |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | yes |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 18.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/salesblink-io/](https://apis.io/providers/salesblink-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SalesBlink Cold Email: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/salesblink-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
